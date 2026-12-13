@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>Audio Mixer · eduardomer0408</string>
+	<key>NSAudioCaptureUsageDescription</key>
+	<string>Audio Mixer needs access to the audio of your apps so it can adjust the volume of each one separately. Sound is never recorded and never leaves your Mac.</string>
+	<key>NSHumanReadableCopyright</key>
+	<string>© 2026 Racks Labs · Edition created by eduardomer0408</string>
+</dict>
+</plist>

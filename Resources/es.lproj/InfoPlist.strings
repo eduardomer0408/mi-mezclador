@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>Mezclador de audio · eduardomer0408</string>
+	<key>NSAudioCaptureUsageDescription</key>
+	<string>Mezclador de audio necesita acceder al audio de las aplicaciones para poder ajustar el volumen de cada una por separado. El sonido no se graba ni sale de tu Mac.</string>
+	<key>NSHumanReadableCopyright</key>
+	<string>© 2026 Racks Labs · Edición creada por eduardomer0408</string>
+</dict>
+</plist>
